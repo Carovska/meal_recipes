@@ -20,18 +20,7 @@ The app uses TheMealDB API to get information about different meals and recipes.
 - Dart
 - TheMealDB API
 
-## Screenshots in folder screenshots
+## Screenshots is in folder screenshots
 
-### Categories
-![Categories](screenshots/categories.png)
-
-### Meals
-![Meals](screenshots/meals.png)
-
-### Recipe Details
-![Recipe Details](screenshots/recipe_details.png)
-
-### Random Recipe
-![Random Recipe](screenshots/random_recipe.png)
 
 
