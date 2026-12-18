@@ -34,8 +34,7 @@ The app uses TheMealDB API to get information about different meals and recipes.
 ### Random Recipe
 ![Random Recipe](screenshots/screenshots/random_recipe.png)
 
-(screenshots/screenshots/search.png)
+![Search](screenshots/search.png)
 
-(screenshots/screenshots/search1.png)
-
+![Search 1](screenshots/search1.png)
 
