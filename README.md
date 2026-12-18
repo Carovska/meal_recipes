@@ -23,16 +23,16 @@ The app uses TheMealDB API to get information about different meals and recipes.
 ## Screenshots
 
 ### Categories
-![Categories](screenshots/Screenshot 2026-12-18 185355.png)
+![Categories](screenshots/Screenshot%202026-12-18%20185355.png)
 
 ### Meals
-![Meals](screenshots/Screenshot 2026-12-18 185412.png)
+![Meals](screenshots/Screenshot%202026-12-18%20185412.png)
 
 ### Recipe Details
-![Recipe Details](screenshots/Screenshot 2026-12-18 185424.png)
+![Recipe Details](screenshots/Screenshot%202026-12-18%20185424.png)
 
 ### Random Recipe
-![Random Recipe](screenshots/Screenshot 2026-12-18 185458.png)
+![Random Recipe](screenshots/Screenshot%202026-12-18%20185458.png)
 
 
 
